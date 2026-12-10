@@ -16,6 +16,7 @@ A minimal Node.js HTTP application with automated tests and a GitHub Actions pip
 1. Install Node.js 22 and dependencies with `npm ci`.
 2. Run the application tests with `npm test`.
 3. After tests pass on a push to `main`, build the Docker image and push `latest` and commit-specific tags to Docker Hub.
+4. Pull the published `latest` image and smoke-test its `/health` endpoint.
 
 The workflow requests read-only repository contents permission. Docker Hub credentials are read from GitHub Actions secrets and are never stored in the repository.
 
